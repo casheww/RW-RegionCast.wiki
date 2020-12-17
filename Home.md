@@ -21,3 +21,5 @@ The name of the region or subregion being displayed can be changed directly by r
 - [Latest release](https://github.com/casheww/RW-RegionCast/releases/latest)
 
 ---
+
+Are you a region creator? Check the [RegionCast and Custom Regions](https://github.com/casheww/RW-RegionCast/wiki/RegionCast-and-Custom-Regions) page!
