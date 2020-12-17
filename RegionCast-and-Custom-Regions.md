@@ -1,6 +1,7 @@
+This page is mostly for region pack creators or other interested parties.
+
 ### Thumbnails
 
-This section is mostly for region pack creators or other interested parties.<br>
 To submit a thumbnail for your region you can submit a GitHub issue using [this template](https://github.com/casheww/RW-RegionCast/issues/new?assignees=casheww&labels=custom+region+req&template=custom-region-request.md&title=Custom+Region+%3A+%5BRegion+name%5D).
 
 ### Replacement region names
