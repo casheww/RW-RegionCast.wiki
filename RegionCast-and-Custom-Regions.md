@@ -6,7 +6,7 @@ To submit a thumbnail for your region you can submit a GitHub issue using [this 
 
 ### Replacement region names
 
-*Note: this requires the region pack to be set up using [CRS](https://github.com/Garrakx/Custom-Regions#readme)*
+*Note: this requires the region pack to be set up using [Garrakx's CRS](https://github.com/Garrakx/Custom-Regions#readme)*
 
 To change a region/subregion name displayed on the DiscordRP, go to<br>
 `./Mods/CustomResources/<region-pack-name>/World/Regions/<region-code>/`<br>
