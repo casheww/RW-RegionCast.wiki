@@ -22,4 +22,5 @@ The name of the region or subregion being displayed can be changed directly by r
 
 ---
 
-Are you a region creator? Check the [RegionCast and Custom Regions](https://github.com/casheww/RW-RegionCast/wiki/RegionCast-and-Custom-Regions) page!
+Are you a region creator? Check the [RegionCast and Custom Regions page](https://github.com/casheww/RW-RegionCast/wiki/RegionCast-and-Custom-Regions)!
+Or maybe you're making a custom slugcat character? See [the custom sluggo page](https://github.com/casheww/RW-RegionCast/wiki/Custom-Slugcats)!
