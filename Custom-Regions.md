@@ -1,3 +1,7 @@
+updates to this information will be posted [here](https://rain-world-modding.github.io/rain-world-modding/pages/utility-mods/RegionCast.html)
+
+---
+
 This page is mostly for region pack creators or other interested parties.
 
 ### Thumbnails
