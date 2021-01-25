@@ -1,3 +1,7 @@
+***updates to this information will be posted [here](https://rain-world-modding.github.io/rain-world-modding/pages/utility-mods/RegionCast.html)***
+
+---
+
 Everyone loves slugcats!<br>
 Custom slugcat character mods are now *kind of* compatible with RegionCast's DiscordRP.
 
