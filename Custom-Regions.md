@@ -1,4 +1,4 @@
-***This information is no longer being update. Go [here](https://rain-world-modding.github.io/pages/utility-mods/RegionCast.html)!***
+***This information is no longer being updated. Go [here](https://rain-world-modding.github.io/pages/utility-mods/RegionCast.html)!***
 
 <br/><br/><br/><br/><br/><br/><br/><br/><br/>
 
